@@ -28,9 +28,9 @@ mkdir ../tulips-lees/solr
 cp server/solr/solr.xml ../tulips-lees/solr
 ```
 
-続いて、Solrサーバの作成：
+続いて、Solrサーバの起動とコアの作成：
 
 ```
-./bin/solr create -c tulips -d ../tulips-lees/solr/tulips/
-./bin/solr start -p 8984
+./bin/solr start -s ../tulips-lees/solr
+./bin/solr create -c tulips
 ```
