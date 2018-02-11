@@ -41,3 +41,10 @@ cp server/solr/solr.xml ../tulips-lees/solr
 cd tulips-lees
 curl -X POST -H 'Content-type:application/json' --data-binary @solr-fields.json http://localhost:8983/api/cores/tulips/schema
 ```
+
+なお、フィールド設定を初期化するには、以下のコマンドを実行する:
+
+```
+curl -X POST -H 'Content-type:application/json' --data-binary @solr-fields-clean.json http://localhost:8983/api/cores/tulips/schema
+curl -X POST -H 'Content-type:application/json' --data-binary @solr-fields-clean2.json http://localhost:8983/api/cores/tulips/schema
+```
