@@ -12,7 +12,7 @@ sudo apt install oracle-java9-installer
 
 cf. https://medium.com/@shaaslam/how-to-install-oracle-java-9-in-ubuntu-16-04-671e598f0116
 
-## Solr起動
+## Solr起動 + 初期設定
 
 http://lucene.apache.org/solr/mirrors-solr-latest-redir.html から最新のバイナリ版をダウンロードして、展開する：
 
