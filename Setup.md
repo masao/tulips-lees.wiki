@@ -34,3 +34,10 @@ cp server/solr/solr.xml ../tulips-lees/solr
 ./bin/solr start -s ../tulips-lees/solr
 ./bin/solr create -c tulips
 ```
+
+続いて、Solrインデックスのフィールド設定：
+
+```
+cd tulips-lees
+curl -X POST -H 'Content-type:application/json' --data-binary @solr-fields.json http://localhost:8983/api/cores/tulips/schema
+```
