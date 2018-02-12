@@ -20,7 +20,13 @@ for f in filtered_logs/*; do echo $f; bzcat $f | ./ext-session.rb | bzip2 -9 > s
 続いて、セッション内のアクセス文献の一覧を得る（session-idsディレクトリ）：
 
 ```
-for f in sessions/*; do echo $f; bzcat $f | ./ext-session-ids.rb > sessions/`basename $f .bz2`; done
+for f in sessions/*; do echo $f; bzcat $f | ./ext-session-ids.rb > session-ids/`basename $f .bz2`; done
 ```
 
 ## 索引付け
+
+LevelDBのKVSストアに文献単位のアクセス回数を索引付けしておく：
+
+```
+./indexing-logs.rb session-ids/*
+```
