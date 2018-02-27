@@ -54,3 +54,12 @@ curl -X POST -H 'Content-type:application/json' --data-binary @solr-fields-clean
 ```
 gzip -cd outcat2010_2015.csv.gz | ruby import-csv.rb
 ```
+
+## サイズ確認
+
+```
+du -s solr
+1205356 solr
+```
+
+おおよそ1.2GBかかる。
