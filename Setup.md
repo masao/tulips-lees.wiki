@@ -55,6 +55,8 @@ curl -X POST -H 'Content-type:application/json' --data-binary @solr-fields-clean
 gzip -cd outcat2010_2015.csv.gz | ruby import-csv.rb
 ```
 
+なお、最終的な索引にはクエリ情報を含めたいので [[UsageAnalysis]] の処理を先に終わらせてから、すべての書誌情報のインデクシング処理を行うこと。
+
 ## サイズ確認
 
 ```
